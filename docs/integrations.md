@@ -60,7 +60,7 @@ A tip for rules files (`AGENTS.md`, `.cursorrules`, `CLAUDE.md`): add a line suc
 ```yaml
 repos:
   - repo: https://github.com/amit4app/vibecheck-scan
-    rev: main
+    rev: v0.1.0
     hooks:
       - id: vibecheck-scan
 ```
@@ -80,7 +80,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: amit4app/vibecheck-scan@main
+      - uses: amit4app/vibecheck-scan@v0.1.0
         with:
           path: "."
           fail-on: high
