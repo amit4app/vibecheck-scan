@@ -1,8 +1,7 @@
 # vibecheck-scan
 
 [![CI](https://github.com/amit4app/vibecheck-scan/actions/workflows/ci.yml/badge.svg)](https://github.com/amit4app/vibecheck-scan/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/vibecheck-scan)](https://pypi.org/project/vibecheck-scan/)
-[![Python](https://img.shields.io/pypi/pyversions/vibecheck-scan)](https://pypi.org/project/vibecheck-scan/)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Catch the security mistakes that slip into fast-built apps, while your coding assistant is still writing them.**
@@ -12,9 +11,11 @@ Secret keys in browser code. `.env` files on their way into Git. Databases left 
 vibecheck-scan finds them, explains each one in plain language, and gives you a ready-made prompt to paste into your assistant to fix it. Better still, hook it into your assistant and it checks every file the moment it's written, so the assistant fixes its own mistake before you ever see it.
 
 ```
-pipx install vibecheck-scan
+pipx install git+https://github.com/amit4app/vibecheck-scan
 vibecheck-scan scan .
 ```
+
+Or with uv: `uv tool install git+https://github.com/amit4app/vibecheck-scan`. A PyPI release is on the way.
 
 ```
 CRITICAL  VC001  Secret key written into the code
@@ -92,7 +93,7 @@ More detail in [docs/integrations.md](docs/integrations.md).
 ```yaml
 repos:
   - repo: https://github.com/amit4app/vibecheck-scan
-    rev: v0.1.0
+    rev: main
     hooks:
       - id: vibecheck-scan
 ```
@@ -105,7 +106,7 @@ permissions:
   security-events: write
 steps:
   - uses: actions/checkout@v4
-  - uses: amit4app/vibecheck-scan@v0.1.0
+  - uses: amit4app/vibecheck-scan@main
     with:
       fail-on: high
 ```
