@@ -18,9 +18,13 @@ vibecheck-scan scan .
 
 Or with uv: `uvx vibecheck-scan scan .`
 
-![vibecheck-scan finding 14 problems in the demo app, with plain-language fixes](https://raw.githubusercontent.com/amit4app/vibecheck-scan/main/docs/img/scan.png)
+![vibecheck-scan scanning a demo app and finding 14 problems](https://raw.githubusercontent.com/amit4app/vibecheck-scan/main/docs/img/demo.gif)
 
 Try it on the deliberately broken demo app: `vibecheck-scan scan examples/broken-todo-app`.
+
+Every finding explains why it matters, how to fix it, and gives a prompt to hand to your coding assistant:
+
+![A finding in full: why it matters, how to fix it, and a prompt for your coding assistant](https://raw.githubusercontent.com/amit4app/vibecheck-scan/main/docs/img/scan.png)
 
 ## What it catches
 
