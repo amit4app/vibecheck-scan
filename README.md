@@ -18,23 +18,7 @@ vibecheck-scan scan .
 
 Or with uv: `uvx vibecheck-scan scan .`
 
-```
-CRITICAL  VC001  Secret key written into the code
-  src/lib/supabase.ts:6  Supabase service role key in code that ships to the browser
-    > "eyJhb…••••",
-  Why it matters:
-    Anyone who can see this code can copy the key and use it. In browser code that is
-    every visitor; in a repository it is everyone with access ...
-  How to fix:
-    Revoke this key in the provider's dashboard now and create a new one. Put the new
-    key in an environment variable on the server only, and call the API from a server
-    route.
-  Ask your coding assistant:
-    "In src/lib/supabase.ts at line 6: Supabase service role key in code that ships to
-    the browser. Remove the key from the code. Read it from a server-side environment ..."
-
-14 problems (4 critical, 7 high, 3 medium).  Score 0/10
-```
+![vibecheck-scan finding 14 problems in the demo app, with plain-language fixes](https://raw.githubusercontent.com/amit4app/vibecheck-scan/main/docs/img/scan.png)
 
 Try it on the deliberately broken demo app: `vibecheck-scan scan examples/broken-todo-app`.
 
