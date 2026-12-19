@@ -1,0 +1,7 @@
+- id: vibecheck-scan
+  name: vibecheck-scan
+  description: Stop common security mistakes (leaked keys, committed .env files and more) before they are committed.
+  entry: vibecheck-scan scan --fail-on high
+  language: python
+  pass_filenames: false
+  always_run: true

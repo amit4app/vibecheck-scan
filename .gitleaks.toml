@@ -1,0 +1,8 @@
+# Use the standard gitleaks rules, with one exception: the demo app contains fake keys
+# on purpose so that vibecheck-scan has something to find.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Deliberately insecure demo app with fake keys"
+paths = ['''(^|/)examples/broken-todo-app/''']
