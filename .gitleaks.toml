@@ -3,6 +3,6 @@
 [extend]
 useDefault = true
 
-[[allowlists]]
+[allowlist]
 description = "Deliberately insecure demo app with fake keys"
 paths = ['''(^|/)examples/broken-todo-app/''']

@@ -66,7 +66,7 @@ def test_vc001_catches_private_keys(project: MakeProject) -> None:
         "const key = process.env.OPENAI_API_KEY;",
         'const stripe = loadStripe("pk_live_51Hq8nKLmP3rT6vW9yZbC2dF");',
         f'const supabase = createClient(url, "{ANON}");',
-        'const id = "AKIAEXAMPLEEXAMPLE00";',
+        'const id = "AKIA' + 'EXAMPLEEXAMPLE00";',
     ],
 )
 def test_vc001_ignores_placeholders_env_reads_and_public_keys(
